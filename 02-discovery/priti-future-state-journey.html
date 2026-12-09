@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Future-State Journey: Priti, the Rural-Route Driver</title>
+<style>
+:root{--bg:#f6f6f2;--ink:#1b2430;--muted:#5a6472;--line:#d9dad3;--stage-bg:#e1f5ee;--stage-line:#0f6e56;--stage-ink:#085041;--state-bg:#eceae2;--state-line:#8a8880;--state-ink:#3a3935;--fix-bg:#faece7;--fix-line:#993c1d;--fix-ink:#712b13;--arrow:#5a6472}
+@media (prefers-color-scheme:dark){:root{--bg:#161a20;--ink:#e8e9ea;--muted:#a0a8b3;--line:#2e343d;--stage-bg:#085041;--stage-line:#5dcaa5;--stage-ink:#e1f5ee;--state-bg:#2a2d33;--state-line:#8a8c92;--state-ink:#dcdde0;--fix-bg:#712b13;--fix-line:#f0997b;--fix-ink:#faece7;--arrow:#a0a8b3}}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0 auto;max-width:760px;padding:40px 20px 64px;color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,h3,.sans{font-family:"Helvetica Neue",Arial,sans-serif}
+h1{font-size:28px;line-height:1.25;margin:0 0 16px;font-weight:600}
+h2{font-size:20px;margin:40px 0 12px;font-weight:600}
+h3{font-size:17px;margin:24px 0 6px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}
+.brief{border-left:3px solid var(--stage-line);padding-left:16px;margin:20px 0}
+.brief p{margin-bottom:8px}
+.brief b{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+svg{display:block;width:100%;height:auto;margin:8px 0 0}
+svg text{font-family:"Helvetica Neue",Arial,sans-serif}
+.th{font-size:14px;font-weight:600}.ts{font-size:12px}
+.stage rect{fill:var(--stage-bg);stroke:var(--stage-line);stroke-width:.75}
+.stage .th{fill:var(--stage-ink)}.stage .ts{fill:var(--stage-ink)}
+.state rect{fill:var(--state-bg);stroke:var(--state-line);stroke-width:.75}
+.state text{fill:var(--state-ink)}
+.fix rect{fill:var(--fix-bg);stroke:var(--fix-line);stroke-width:.75}
+.fix text{fill:var(--fix-ink)}
+.arr{stroke:var(--arrow);stroke-width:1.5;fill:none}
+ul,ol{margin:0 0 12px;padding-left:22px;max-width:68ch}
+li{margin-bottom:6px}
+.stages li strong,.adv strong{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+.notes{color:var(--muted);font-size:15px}
+:focus-visible{outline:2px solid var(--stage-line);outline-offset:2px}
+</style>
+</head>
+<body>
+<h1>Future-State Journey: Priti, the Rural-Route Driver</h1>
+
+<div class="brief">
+<p><b>Persona</b> Priti covers rural routes where half her area has no signal. She wants to know her stops and complete her deliveries reliably, with or without connectivity.</p>
+<p><b>Strategy</b> Reclaim operational simplicity by stripping away legacy noise and ensuring the tool is the fastest for everyday work.</p>
+<p><b>Value proposition</b> A delivery app drivers can rely on from first stop to last. Routes survive crashes and dead zones, photo proofs upload with confirmation, and core actions take one tap. Dispatchers see accurate, real-time status. Drivers drop the paper backups, fleets run on one trusted system, and renewals become easier to win.</p>
+</div>
+
+<h2>Timeline at a glance</h2>
+<svg viewBox="0 0 680 220" role="img" aria-labelledby="t d">
+<title id="t">Priti's future-state journey in four stages</title>
+<desc id="d">A left-to-right timeline: Load once, Deliver, Prove it, Close out. Under each stage is how Priti feels and the pain point it fixes.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g class="stage"><rect x="40" y="30" width="135" height="60" rx="8"/><text class="th" x="107" y="50" text-anchor="middle" dominant-baseline="central">1. Load once</text><text class="ts" x="107" y="70" text-anchor="middle" dominant-baseline="central">Stop list caches offline</text></g>
+<g class="stage"><rect x="195" y="30" width="135" height="60" rx="8"/><text class="th" x="262" y="50" text-anchor="middle" dominant-baseline="central">2. Deliver</text><text class="ts" x="262" y="70" text-anchor="middle" dominant-baseline="central">One tap, works offline</text></g>
+<g class="stage"><rect x="350" y="30" width="135" height="60" rx="8"/><text class="th" x="417" y="50" text-anchor="middle" dominant-baseline="central">3. Prove it</text><text class="ts" x="417" y="70" text-anchor="middle" dominant-baseline="central">Photo queues, retries</text></g>
+<g class="stage"><rect x="505" y="30" width="135" height="60" rx="8"/><text class="th" x="572" y="50" text-anchor="middle" dominant-baseline="central">4. Close out</text><text class="ts" x="572" y="70" text-anchor="middle" dominant-baseline="central">Syncs, dispatch sees all</text></g>
+<line class="arr" x1="177" y1="60" x2="193" y2="60" marker-end="url(#ah)"/>
+<line class="arr" x1="332" y1="60" x2="348" y2="60" marker-end="url(#ah)"/>
+<line class="arr" x1="487" y1="60" x2="503" y2="60" marker-end="url(#ah)"/>
+<g class="state"><rect x="40" y="110" width="135" height="36" rx="8"/><text class="ts" x="107" y="128" text-anchor="middle" dominant-baseline="central">Feels: confident</text></g>
+<g class="state"><rect x="195" y="110" width="135" height="36" rx="8"/><text class="ts" x="262" y="128" text-anchor="middle" dominant-baseline="central">Feels: in flow</text></g>
+<g class="state"><rect x="350" y="110" width="135" height="36" rx="8"/><text class="ts" x="417" y="128" text-anchor="middle" dominant-baseline="central">Feels: assured</text></g>
+<g class="state"><rect x="505" y="110" width="135" height="36" rx="8"/><text class="ts" x="572" y="128" text-anchor="middle" dominant-baseline="central">Feels: trusted</text></g>
+<g class="fix"><rect x="40" y="162" width="135" height="36" rx="8"/><text class="ts" x="107" y="180" text-anchor="middle" dominant-baseline="central">Fixes: screenshots</text></g>
+<g class="fix"><rect x="195" y="162" width="135" height="36" rx="8"/><text class="ts" x="262" y="180" text-anchor="middle" dominant-baseline="central">Fixes: blank route</text></g>
+<g class="fix"><rect x="350" y="162" width="135" height="36" rx="8"/><text class="ts" x="417" y="180" text-anchor="middle" dominant-baseline="central">Fixes: silent fails</text></g>
+<g class="fix"><rect x="505" y="162" width="135" height="36" rx="8"/><text class="ts" x="572" y="180" text-anchor="middle" dominant-baseline="central">Fixes: stale board</text></g>
+</svg>
+
+<h2>The four stages</h2>
+<ol class="stages">
+<li><strong>Load once</strong>
+<ul>
+<li><strong>User Action:</strong> Taps Start Route -&gt; full stop list caches before she leaves coverage.</li>
+<li><strong>Internal State:</strong> Confident -&gt; no morning screenshot ritual needed.</li>
+<li><strong>Pain Point Addressed:</strong> Offline cache failure and buried Start Route (BUG-2050, BUG-2079).</li>
+</ul></li>
+<li><strong>Deliver</strong>
+<ul>
+<li><strong>User Action:</strong> Taps Delivered once -&gt; stop saves locally, survives crashes, next stop appears.</li>
+<li><strong>Internal State:</strong> In flow -&gt; the app is now faster than paper.</li>
+<li><strong>Pain Point Addressed:</strong> Blank offline route, three-tap completion, crash-lost stops (BUG-2050, BUG-2055, BUG-2031).</li>
+</ul></li>
+<li><strong>Prove it</strong>
+<ul>
+<li><strong>User Action:</strong> Snaps the proof photo -&gt; upload queues and retries without her attention.</li>
+<li><strong>Internal State:</strong> Assured -&gt; a clear "saved" confirmation means no retakes.</li>
+<li><strong>Pain Point Addressed:</strong> Silent upload failures and repeated retakes (BUG-2061).</li>
+</ul></li>
+<li><strong>Close out</strong>
+<ul>
+<li><strong>User Action:</strong> Regains signal -&gt; progress and proofs sync; dispatch sees completed stops.</li>
+<li><strong>Internal State:</strong> Trusted -&gt; nothing to re-report, call in, or double-check.</li>
+<li><strong>Pain Point Addressed:</strong> Dashboard status lag and paper backups (BUG-2072, UXR-12).</li>
+</ul></li>
+</ol>
+
+<h2>3 competitive advantages over the manual workaround</h2>
+<ol class="adv">
+<li><strong>Live, not frozen:</strong> Reassignments arrive on reconnect -&gt; she never drives from an outdated screenshot.</li>
+<li><strong>Visible progress:</strong> Every stop syncs to dispatch -&gt; offline work no longer disappears into a blind spot.</li>
+<li><strong>Verified proof:</strong> Confirmed photo uploads -&gt; delivery evidence is trustworthy, with no repeat retakes.</li>
+</ol>
+
+<h2>Notes</h2>
+<ul class="notes">
+<li>Stages 2-4 are inferred from the value proposition, since the research only documents Priti's screenshot habit and offline failure. Validate the stage 3 and 4 behaviors with her in a follow-up interview.</li>
+<li>The strategy of stripping legacy noise shows up mainly in stages 1 and 2, where Start Route and Delivered need to be the most prominent actions. This depends on addressing BUG-2079, which isn't in the value proposition's wording.</li>
+</ul>
+</body>
+</html>
