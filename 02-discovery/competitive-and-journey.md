@@ -19,5 +19,4 @@ It depends on a morning snapshot being complete. If she captures it late or inco
 It disconnects her from the system. She cannot mark stops delivered in-app, so her progress is invisible to dispatchers until she reconnects. This compounds the status-lag problem already seen on the dispatcher board (BUG-2072).
 It leaves proof-of-delivery exposed. Photo uploads already fail silently on weak signal (BUG-2061), so rural delivery evidence is at risk too.
 - **The evidence, a specific quote or behavior from the research that proves this:** It is invisible to the business. The research documents Priti's screenshot habit and the offline bug
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/MayurT10/Product-School/blob/main/02-discovery/priti-future-state-journey.md
-
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/MayurT10/Product-School/blob/main/02-discovery/priti-future-state-journey.html
